@@ -25,7 +25,7 @@ const members = [
     role: 'Filha',
     photo: '/avatares/Gabriela (Filha).png',
     message:
-      '[Mensagem da Gabriela para a Simone. Escrever aqui uma lembrança, gratidão ou declaração de amor.]',
+      'Mamãe, feliz aniversário! 💖 Obrigada por todo seu amor, cuidado e por sempre estar ao meu lado. Você é minha base e meu maior exemplo. Que Deus te abençoe com muita saúde, paz e felicidade. Te amo muito! 🎉',
   },
   {
     id: 'mariana',
@@ -33,7 +33,7 @@ const members = [
     role: 'Filha',
     photo: '/avatares/Mariana (Filha).png',
     message:
-      '[Mensagem da Mariana para a Simone. Escrever aqui uma homenagem afetuosa e pessoal.]',
+      'mae linda, feliz aniversário, que esse dia seja repleto de alegria, continue sendo essa pessoa incrível que você é! obrigada por ser uma mae tao boa, meu maior exemplo! te amo ❤️',
   },
   {
     id: 'jorge',
@@ -41,7 +41,7 @@ const members = [
     role: 'Genro',
     photo: '/avatares/Jorge (Genro).png',
     message:
-      '[Mensagem do Jorge para a Simone. Escrever aqui uma homenagem respeitosa e carinhosa.]',
+      'Feliz aniversário Simone(mamãe velha), parabéns pelos 55 aninhos! Que papai do céu te abençoe sempre, muitas felicidades, alegrias e saúde!',
   },
   {
     id: 'lucas',
@@ -49,7 +49,7 @@ const members = [
     role: 'Genro',
     photo: '/avatares/Lucas (Genro).png',
     message:
-      '[Mensagem do Lucas para a Simone. Escrever aqui uma homenagem respeitosa e carinhosa.]',
+      'Oi minha sogrinha, seu genro preferido está aqui para desejar  um feliz aniversário, e que você aproveite cada momento desse dia tão especial. Agradeço você por ser essa pessoa tão querida e gente boa, espero encher seu saco por um longo tempo ainda. Viva seu dia! Abraços!',
   },
   {
     id: 'vicentina',
@@ -57,14 +57,14 @@ const members = [
     role: 'Mae',
     photo: '/avatares/Vicentina (Mãe).png',
     message:
-      '[Mensagem da Vicentina para a Simone. Escrever aqui uma fala de mãe para filha, com carinho e orgulho.]',
+      'Simone, Que em todos os dias de sua vida, você tenha as mãos de Deus pra te sustentar, o sorriso de Deus para te iluminar, as Palavras de Deus para te guiar, e o Amor de Deus para todo o sempre te abençoar. Feliz Aniversario! ',
   },
   {
     id: 'luna',
     name: 'Luna',
     role: 'Neta',
     photo: '/avatares/Luna (Neta).png',
-    audio: '/audio/luna.mp3',
+    audio: '/audio/luna.ogg',
   },
 ]
 
